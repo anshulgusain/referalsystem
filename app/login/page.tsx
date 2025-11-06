@@ -17,7 +17,7 @@ export default function LoginPage() {
         setMessage('Logging in...');
 
         try {
-            const response = await axios.post('http://localhost:5000/api/login', {
+            const response = await axios.post('https://referalsystem-1.onrender.com/api/login', {
                 email,
                 password,
             });

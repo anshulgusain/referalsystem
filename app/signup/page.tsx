@@ -19,7 +19,7 @@ export default function SignupPage() {
         setMessage('Signing up...');
 
         try {
-            const response = await axios.post('http://localhost:5000/api/signup', {
+            const response = await axios.post('https://referalsystem-1.onrender.com/api/signup', {
                 email,
                 password,
                 referrerEmail: referrerEmail || undefined,
